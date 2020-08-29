@@ -102,6 +102,22 @@ db> gdb
 |frame		| Te dice donde estas parado en el programa (Stack Frame)|
 
 
+### Recompilado rápido del Kernel (Súper Útil)
+
+Existen una serie de banderas que pueden utilizarse para realizar un recompilado
+más rápido del kernel. Estas son las siguientes:
+```
+make NO_KERNELCLEAN=yes NO_KERNELDEPEND=yes
+MODULES_WITH_WORLD=yes buildkernel KERNCONF=KERNELCONF
+NO
+```
+
+- NO_KERNELCLEAN: evita que se eliminen los archivos ya compilados
+que no necesitan ser recompilados
+- NO_KERNELDEPEND: evita revisar el árbol de dependencias. Utilizar
+cuando no se haya realizado ningúun cambio en un header.
+- MODULES WITH WORLD: evita el recompilado de lo módulos del kernel.
+
 ### Bilbiografía:
 
 - [KERNEL DEBUG](https://www.freebsd.org/doc/en_US.ISO8859-1/books/developers-handbook/kerneldebug-online-ddb.html)
