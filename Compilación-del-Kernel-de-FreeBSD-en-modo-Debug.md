@@ -90,6 +90,18 @@ db> gdb
 *Nota: Tener en consideracion que se deben copiar los archivos de `/usr/obj` en la VM1 hacia la VM2 para poder debuggear el kernel.
 
 
+### Comandos útiles a la hora de debuggear:
+| Comando | Explicación |
+|---|---|
+| break {where} | Agrega un breakpoint, puede ser un nombre de método, o una línea de archivo |
+| continue      | Continúa la ejecución hasta el próximo breakpoint |
+| next          | Ejecuta la línea actual (Mismo nivel de produnidad) | 
+| step          | Ejecuta la línea actual ingresando al método que se está convocando (Step-in) | 
+|info locals    | Imprime variables locales|
+|print *dato 	| Imprimir estructuras de datos|
+|frame		| Te dice donde estas parado en el programa (Stack Frame)|
+
+
 ### Bilbiografía:
 
 - [KERNEL DEBUG](https://www.freebsd.org/doc/en_US.ISO8859-1/books/developers-handbook/kerneldebug-online-ddb.html)
