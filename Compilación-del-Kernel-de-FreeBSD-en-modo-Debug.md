@@ -112,11 +112,11 @@ MODULES_WITH_WORLD=yes buildkernel KERNCONF=KERNELCONF
 NO
 ```
 
-- NO_KERNELCLEAN: evita que se eliminen los archivos ya compilados
+- **NO_KERNELCLEAN:** evita que se eliminen los archivos ya compilados
 que no necesitan ser recompilados
-- NO_KERNELDEPEND: evita revisar el árbol de dependencias. Utilizar
+- **NO_KERNELDEPEND:** evita revisar el árbol de dependencias. Utilizar
 cuando no se haya realizado ningúun cambio en un header.
-- MODULES WITH WORLD: evita el recompilado de lo módulos del kernel.
+- **MODULES WITH WORLD:** evita el recompilado de lo módulos del kernel.
 
 ### Bilbiografía:
 
